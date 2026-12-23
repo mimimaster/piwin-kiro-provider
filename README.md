@@ -180,4 +180,4 @@ See [AGENTS.md](AGENTS.md) for detailed development guidance and [.agents/summar
 
 ## License
 
-MIT
+MITNC-1.0 (MIT + NO CLAUDE License). See [LICENSE](./LICENSE).
